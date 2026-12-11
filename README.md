@@ -15,4 +15,10 @@ This repository provides a collection of RsNLME examples.
 - Example 11: One Compartment First Order Absorption Emax Categorical Model with VPC
 - Example 12: Two Compartment IV Bolus - Stepwise Covariate Search, Bootstrapping, & VPC
 
+## Data Preparation
+
+Illustrative, as-is data preparation example scripts (not validated or SDLC-developed Certara software products):
+
+- [NONMEM to NLME (`Data_Preparation/NONMEM_to_NLME/`)](Data_Preparation/NONMEM_to_NLME/README.md): Convert long-format NONMEM datasets (multiple `DV` or `AMT` types) to wide-format NLME datasets
+
 Visit the [RsNLME Documentation Website](https://certara.github.io/R-RsNLME/) for additional details.
